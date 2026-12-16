@@ -15,13 +15,31 @@
       1.04
     ],
     "parallaxe": 0.006,
-    "ajustement": "entier"
+    "ajustement": "entier",
+    "profondeur": 0.012,
+    "plan": 0.4
   },
   "calques": [
     {
       "id": "decor",
       "ressource": "atelier",
-      "profondeur": 0
+      "profondeur": 0.4
+    },
+    {
+      "id": "etabli",
+      "ressource": "atelier-etabli",
+      "profondeur": 0.9,
+      "echelle": 1.02,
+      "ancre": [
+        0.5,
+        1.0
+      ],
+      "cadre": [
+        0.0,
+        0.36795,
+        1.0,
+        0.63205
+      ]
     }
   ],
   "zones": [
@@ -43,7 +61,8 @@
       "action": {
         "type": "fiche",
         "fiche": "diametre"
-      }
+      },
+      "calque": "etabli"
     },
     {
       "id": "porte-vestiaire",

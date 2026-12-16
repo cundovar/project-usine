@@ -53,7 +53,7 @@ Ce que ce dépôt a ajouté au contrat d'origine :
 
 Retiré : le mode « aperçu », qui lisait une visite auprès de l'application Marx Project.
 
-Chaque scène a une lumière qui varie lentement et un souffle d'air (sur le bouton « Activer le son ») ; l'atelier et le vestiaire ont de la poussière dans la lumière. L'image est agrandie de 4 % pour que le regard suive le pointeur : ses bords dépassent un peu du cadre. Il n'y a pas de calques de profondeur : chaque décor est une seule image.
+Chaque scène a une lumière qui varie lentement et un souffle d'air (sur le bouton « Activer le son ») ; l'atelier et le vestiaire ont de la poussière dans la lumière. L'image est agrandie de 4 % pour que le regard suive le pointeur : ses bords dépassent un peu du cadre. Chaque décor a un premier plan découpé à la main (les deux personnages, les vélos, l'établi, le banc) qui glisse un peu plus que le fond quand le regard bouge. Les tracés sont dans `production/decoupes.json` ; `python3 outils/decouper.py visites/une-usine-deux-generations` (Python et Pillow) refait les fichiers.
 
 ## Vérifié le 2026-12-16
 

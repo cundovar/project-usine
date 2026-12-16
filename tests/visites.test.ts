@@ -36,7 +36,8 @@ describe('calques', () => {
       if (scene.calques.length < 2 || !scene.camera.profondeur) continue;
       // Le calque le plus reculé n'a rien derrière lui : sans agrandissement, son glissement montrerait du noir.
       const fond = [...scene.calques].sort((a, b) => a.profondeur - b.profondeur)[0]!;
-      expect(decalageMaximal(fond.profondeur, scene.camera, scene.reference)).toBeGreaterThan(0);
+      // Un fond posé au plan de netteté ne glisse pas : il n'a rien à couvrir.
+      if (decalageMaximal(fond.profondeur, scene.camera, scene.reference) === 0) continue;
       expect(fond.echelle ?? 1, `${scene.id}/${fond.id}`).toBeGreaterThan(1);
     }
   });

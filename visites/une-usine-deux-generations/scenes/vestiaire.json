@@ -15,18 +15,20 @@
       1.04
     ],
     "parallaxe": 0.006,
-    "ajustement": "entier"
+    "ajustement": "entier",
+    "profondeur": 0.012,
+    "plan": 0.4
   },
   "calques": [
     {
       "id": "decor",
       "ressource": "vestiaire",
-      "profondeur": 0
+      "profondeur": 0.4
     },
     {
       "id": "tirage",
       "ressource": "photo-equipe",
-      "profondeur": 0,
+      "profondeur": 0.4,
       "cadre": [
         0.222,
         0.18,
@@ -34,6 +36,22 @@
         0.143
       ],
       "ajustement": "couvrir"
+    },
+    {
+      "id": "banc",
+      "ressource": "vestiaire-banc",
+      "profondeur": 0.9,
+      "echelle": 1.03,
+      "ancre": [
+        0.6,
+        1.0
+      ],
+      "cadre": [
+        0.23729,
+        0.65688,
+        0.75593,
+        0.34312
+      ]
     }
   ],
   "zones": [

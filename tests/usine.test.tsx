@@ -105,7 +105,7 @@ describe('une usine, deux générations', () => {
     const { container } = render(<Visite />);
     await aller(`#/${ID}/vestiaire`, 'Le vestiaire');
     const calques = [...container.querySelectorAll('img.calque')].map((i) => i.getAttribute('src'));
-    expect(calques).toEqual([`visites/${ID}/medias/vestiaire.webp`, `visites/${ID}/medias/photo-equipe.webp`]);
+    expect(calques).toEqual([`visites/${ID}/medias/vestiaire.webp`, `visites/${ID}/medias/photo-equipe.webp`, `visites/${ID}/medias/vestiaire-banc.webp`]);
     expect(actions().getByRole('button', { name: 'Revenir au présent' })).toBeTruthy();
   });
 

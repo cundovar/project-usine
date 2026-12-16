@@ -15,13 +15,31 @@
       1.04
     ],
     "parallaxe": 0.006,
-    "ajustement": "entier"
+    "ajustement": "entier",
+    "profondeur": 0.012,
+    "plan": 0.4
   },
   "calques": [
     {
       "id": "decor",
       "ressource": "portail-1986",
-      "profondeur": 0
+      "profondeur": 0.4
+    },
+    {
+      "id": "velos",
+      "ressource": "portail-1986-velos",
+      "profondeur": 0.9,
+      "echelle": 1.05,
+      "ancre": [
+        0.84,
+        0.86
+      ],
+      "cadre": [
+        0.67232,
+        0.59955,
+        0.32768,
+        0.27149
+      ]
     }
   ],
   "zones": [
@@ -58,7 +76,8 @@
       "action": {
         "type": "fiche",
         "fiche": "travail"
-      }
+      },
+      "calque": "velos"
     }
   ],
   "repliques": [
