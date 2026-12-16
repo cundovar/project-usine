@@ -4,7 +4,7 @@
 
 Une visite interactive en 2,5D, en français. Une petite-fille accompagne son grand-père devant l'ancienne usine de pièces métalliques où il travaillait. Le chiffre 7 sur la brique réveille un souvenir de 1986 : le portail ouvert, l'atelier, le pied à coulisse, le vestiaire et la photo de l'équipe. Puis la visite revient au présent.
 
-**L'usine, les dialogues et les personnages sont fictifs.** Les cinq images sont générées. Les fiches renvoient à des notices du patrimoine industriel francilien ; elles restent marquées « Maquette — contenu non vérifié » tant qu'une personne ne les a pas relues.
+**L'usine, les dialogues et les personnages sont fictifs.** Les cinq images sont générées. Deux fiches racontent, une explique le pied à coulisse ; des liens mènent à des notices du patrimoine industriel francilien. Les fiches restent marquées « Maquette — contenu non vérifié » tant qu'une personne ne les a pas relues.
 
 Ce dépôt est indépendant. Le lecteur vient du prototype d'immersion de Marx Project, copié le 2026-12-16 puis adapté ; les deux copies évoluent séparément.
 
@@ -57,7 +57,7 @@ Retiré : le mode « aperçu », qui lisait une visite auprès de l'application 
 
 - Types, lint, 48 tests, build, contrôle de la visite en ligne de commande.
 - Dans le navigateur intégré de l'application Claude, sur le dossier construit : le parcours 7 → 1986 → atelier → pied à coulisse → vestiaire → photo → retour au présent ; le fondu vers 1986 ; une fiche ouverte au clavier, fermée par Échap, le focus rendu à son bouton ; l'écran de 360 px (image entière, boutons de 44 px, pas de défilement horizontal) ; aucune requête hors de la page ; aucune erreur en console.
-- Cinq des six liens de sources renvoient une page ; leur contenu n'a pas été lu. Celui du Science Museum Group refuse les requêtes automatiques.
+- Quatre des cinq liens des fiches renvoient une page ; leur contenu n'a pas été lu. Celui du Science Museum Group refuse les requêtes automatiques.
 
 ## Non vérifié
 

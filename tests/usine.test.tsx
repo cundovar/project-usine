@@ -116,7 +116,7 @@ describe('une usine, deux générations', () => {
     const fiche = await screen.findByRole('dialog');
     expect(fiche.textContent).toContain('Fiction pédagogique');
     expect(fiche.textContent).toContain('Pour aller plus loin');
-    expect(within(fiche).getAllByRole('link')).toHaveLength(2);
+    expect(within(fiche).getAllByRole('link')).toHaveLength(1);
   });
 
   it('« Précédent » ramène à la scène d’avant, même après avoir ouvert et fermé une fiche', async () => {

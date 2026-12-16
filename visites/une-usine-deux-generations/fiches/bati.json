@@ -1,18 +1,32 @@
 {
   "schema": "immersion/fiche@1",
   "id": "bati",
-  "rubrique": "Patrimoine",
+  "rubrique": "Récit",
   "titre": "Le bâti industriel",
   "etat": "maquette",
-  "nature": "reconstitution",
-  "certitude": "documente",
+  "nature": "fiction_pedagogique",
+  "certitude": "artistique",
   "blocs": [
     {
+      "type": "replique",
+      "personnage": "Grand-père",
+      "texte": "Regarde la grande fenêtre, là-haut. L’hiver, c’était elle qui nous donnait le jour, bien avant les lampes."
+    },
+    {
       "type": "texte",
-      "texte": "À La Courneuve, Babcock & Wilcox s'installe en 1898 pour fabriquer des chaudières industrielles. Le site rassemble notamment des ateliers de fonderie, de forge, de mécanique et de chaudronnerie. Certaines halles édifiées entre 1919 et 1925 associent béton armé, brique rouge et grandes portes métalliques. La notice patrimoniale et une carte postale de l'entrée permettent d'observer les façades et les accès. En 2023, le Département présente la reconversion de cet ancien site industriel."
+      "texte": "Quand il arrive, l’usine est déjà vieille. La brique a noirci, le béton au-dessus du portail porte des traînées de rouille, et personne ne sait plus qui a peint le grand 7 sur le mur. On dit seulement « la porte sept », comme on dirait le nom d’une rue."
+    },
+    {
+      "type": "texte",
+      "texte": "Derrière les carreaux de la haute fenêtre, il y a l’atelier. Le matin, les vitres tremblent quand les machines démarrent. L’été, on en ouvre quelques-unes avec une perche, et l’on entend la rue entre deux pièces."
+    },
+    {
+      "type": "texte",
+      "texte": "Aujourd’hui les carreaux sont gris de poussière et une chaîne ferme la grille. Le bâtiment tient encore debout. Le grand-père en reconnaît chaque fissure. La petite-fille, elle, voit ce mur pour la première fois."
     },
     {
       "type": "sources",
+      "titre": "Pour aller plus loin",
       "liens": [
         {
           "titre": "Notice Babcock & Wilcox, Atlas du patrimoine de la Seine-Saint-Denis",
