@@ -1,0 +1,13 @@
+{
+  "schema": "immersion/visite@1",
+  "id": "essai",
+  "titre": "Un atelier",
+  "entree": "atelier",
+  "scenes": [
+    "atelier",
+    "cour"
+  ],
+  "fiches": [
+    "etabli"
+  ]
+}

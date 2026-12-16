@@ -1,0 +1,76 @@
+{
+  "schema": "immersion/scene@1",
+  "id": "atelier",
+  "titre": "L’atelier",
+  "sous_titre": "1986",
+  "description": "L'atelier en 1986 : sur l'établi, un axe d'acier et un pied à coulisse ; au fond, la porte du vestiaire.",
+  "reference": {
+    "largeur": 886,
+    "hauteur": 443
+  },
+  "camera": {
+    "repos": [
+      0.5,
+      0.5,
+      1
+    ],
+    "parallaxe": 0,
+    "ajustement": "entier"
+  },
+  "calques": [
+    {
+      "id": "decor",
+      "ressource": "atelier",
+      "profondeur": 0
+    }
+  ],
+  "zones": [
+    {
+      "id": "pied-a-coulisse",
+      "libelle": "Examiner le pied à coulisse",
+      "forme": {
+        "type": "rect",
+        "x": 0.17,
+        "y": 0.64,
+        "l": 0.48,
+        "h": 0.32
+      },
+      "cadrage": [
+        0.45,
+        0.78,
+        1.4
+      ],
+      "action": {
+        "type": "fiche",
+        "fiche": "diametre"
+      }
+    },
+    {
+      "id": "porte-vestiaire",
+      "libelle": "Entrer dans le vestiaire",
+      "forme": {
+        "type": "rect",
+        "x": 0.83,
+        "y": 0.06,
+        "l": 0.16,
+        "h": 0.56
+      },
+      "action": {
+        "type": "aller",
+        "scene": "vestiaire"
+      }
+    }
+  ],
+  "repliques": [
+    {
+      "personnage": "Grand-père",
+      "texte": "Sur l’établi, je gardais toujours cet outil à portée de main."
+    }
+  ],
+  "animations": [],
+  "sons": [],
+  "alternative_textuelle": "Un pied à coulisse et un axe d’acier sur un établi en bois, dans l’atelier.",
+  "validation": {
+    "etat": "brouillon"
+  }
+}

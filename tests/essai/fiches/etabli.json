@@ -1,0 +1,58 @@
+{
+  "schema": "immersion/fiche@1",
+  "id": "etabli",
+  "rubrique": "Travail",
+  "titre": "L'établi",
+  "etat": "verifie",
+  "nature": "archive_authentique",
+  "certitude": "documente",
+  "blocs": [
+    {
+      "type": "texte",
+      "texte": "Un texte d'essai."
+    },
+    {
+      "type": "calcul",
+      "operation": "rapport",
+      "libelle": "Part d'essai",
+      "numerateur": {
+        "libelle": "A",
+        "valeur": 1,
+        "unite": "francs",
+        "periode": "1900",
+        "source": "essai"
+      },
+      "denominateur": {
+        "libelle": "B",
+        "valeur": 4,
+        "unite": "francs",
+        "periode": "1900",
+        "source": "essai"
+      }
+    },
+    {
+      "type": "replique",
+      "personnage": "Ouvrière",
+      "texte": "Je le range chaque soir."
+    },
+    {
+      "type": "sources",
+      "liens": [
+        {
+          "titre": "Une notice d'essai",
+          "url": "https://exemple.org/notice"
+        }
+      ]
+    }
+  ],
+  "questions_preparees": [
+    {
+      "question": "Une question ?",
+      "reponse": "Une réponse."
+    }
+  ],
+  "sortie": {
+    "libelle": "Passer dans la cour",
+    "scene": "cour"
+  }
+}

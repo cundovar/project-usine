@@ -1,0 +1,30 @@
+{
+  "schema": "immersion/fiche@1",
+  "id": "diametre",
+  "rubrique": "Gestes",
+  "titre": "Contrôler un diamètre",
+  "etat": "maquette",
+  "nature": "reconstitution",
+  "certitude": "documente",
+  "blocs": [
+    {
+      "type": "replique",
+      "personnage": "Grand-père",
+      "texte": "Avec le pied à coulisse, je vérifiais le diamètre de la pièce. Les premiers jours, ma collègue me faisait recommencer pour que je retrouve la même mesure."
+    },
+    {
+      "type": "texte",
+      "texte": "Un pied à coulisse à vernier possède une règle graduée et une petite échelle coulissante. Pour contrôler le diamètre extérieur de l'axe, on place les deux grands becs de part et d'autre de la pièce et on les approche jusqu'au contact. La règle donne les millimètres entiers. On repère ensuite le trait du vernier aligné avec un trait de la règle pour lire la fraction de millimètre. L'exemplaire conservé au Science Museum Group est daté de 1950 à 1983 et son échelle métrique est graduée au dixième de millimètre."
+    },
+    {
+      "type": "sources",
+      "liens": [
+        {
+          "titre": "Pied à coulisse à vernier, exemplaire 1984-1131 du Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co145040/sliding-vernier-callipers-for-inside-and-outside-use"
+        }
+      ]
+    }
+  ],
+  "questions_preparees": []
+}

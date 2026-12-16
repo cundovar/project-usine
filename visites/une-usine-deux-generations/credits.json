@@ -1,0 +1,60 @@
+{
+  "schema": "immersion/credits@1",
+  "ressources": {
+    "portail-present": {
+      "fichier": "medias/portail-present.webp",
+      "nature": "illustration_generee",
+      "auteur": "Image générée, sans auteur déclaré",
+      "origine": "Planche générée avec ImageGen, découpée en fichiers WebP",
+      "licence": "Conditions d'usage de l'outil non relues",
+      "usage_commercial": "a_verifier",
+      "attribution": "Le portail, aujourd'hui — décor reconstitué",
+      "outil": "ImageGen",
+      "note": "Visite interactive en 2,5D. Récit fictif et décors reconstitués d'après des références du patrimoine industriel francilien."
+    },
+    "portail-1986": {
+      "fichier": "medias/portail-1986.webp",
+      "nature": "illustration_generee",
+      "auteur": "Image générée, sans auteur déclaré",
+      "origine": "Planche générée avec ImageGen, découpée en fichiers WebP",
+      "licence": "Conditions d'usage de l'outil non relues",
+      "usage_commercial": "a_verifier",
+      "attribution": "Le portail en 1986 — décor reconstitué",
+      "outil": "ImageGen",
+      "note": "Visite interactive en 2,5D. Récit fictif et décors reconstitués d'après des références du patrimoine industriel francilien."
+    },
+    "atelier": {
+      "fichier": "medias/atelier.webp",
+      "nature": "illustration_generee",
+      "auteur": "Image générée, sans auteur déclaré",
+      "origine": "Planche générée avec ImageGen, découpée en fichiers WebP",
+      "licence": "Conditions d'usage de l'outil non relues",
+      "usage_commercial": "a_verifier",
+      "attribution": "L'atelier — décor reconstitué",
+      "outil": "ImageGen",
+      "note": "Visite interactive en 2,5D. Récit fictif et décors reconstitués d'après des références du patrimoine industriel francilien."
+    },
+    "vestiaire": {
+      "fichier": "medias/vestiaire.webp",
+      "nature": "illustration_generee",
+      "auteur": "Image générée, sans auteur déclaré",
+      "origine": "Planche générée avec ImageGen, découpée en fichiers WebP",
+      "licence": "Conditions d'usage de l'outil non relues",
+      "usage_commercial": "a_verifier",
+      "attribution": "Le vestiaire — décor reconstitué",
+      "outil": "ImageGen",
+      "note": "Visite interactive en 2,5D. Récit fictif et décors reconstitués d'après des références du patrimoine industriel francilien."
+    },
+    "photo-equipe": {
+      "fichier": "medias/photo-equipe.webp",
+      "nature": "illustration_generee",
+      "auteur": "Image générée, sans auteur déclaré",
+      "origine": "Tirage généré séparément avec ImageGen",
+      "licence": "Conditions d'usage de l'outil non relues",
+      "usage_commercial": "a_verifier",
+      "attribution": "Tirage de l'équipe, créé pour le récit",
+      "outil": "ImageGen",
+      "note": "Reconstitution fictive — équipe de l'atelier, 1986. Les personnages et le tirage ont été créés pour le récit."
+    }
+  }
+}

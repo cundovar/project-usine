@@ -1,0 +1,23 @@
+{
+  "schema": "immersion/visite@1",
+  "id": "une-usine-deux-generations",
+  "titre": "Une usine, deux générations",
+  "entree": "portail-present",
+  "scenes": [
+    "portail-present",
+    "portail-1986",
+    "atelier",
+    "vestiaire",
+    "retour"
+  ],
+  "fiches": [
+    "bati",
+    "travail",
+    "diametre",
+    "vestiaire-1986",
+    "equipe"
+  ],
+  "theme": {
+    "accent": "#d9a441"
+  }
+}

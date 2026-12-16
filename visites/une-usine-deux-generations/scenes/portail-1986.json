@@ -1,0 +1,76 @@
+{
+  "schema": "immersion/scene@1",
+  "id": "portail-1986",
+  "titre": "Le portail",
+  "sous_titre": "1986",
+  "description": "Le même portail en 1986, ouvert sur la cour : les ouvriers entrent, les vélos sont rangés contre le mur.",
+  "reference": {
+    "largeur": 885,
+    "hauteur": 442
+  },
+  "camera": {
+    "repos": [
+      0.5,
+      0.5,
+      1
+    ],
+    "parallaxe": 0,
+    "ajustement": "entier"
+  },
+  "calques": [
+    {
+      "id": "decor",
+      "ressource": "portail-1986",
+      "profondeur": 0
+    }
+  ],
+  "zones": [
+    {
+      "id": "porte-atelier",
+      "libelle": "Entrer dans l’atelier",
+      "forme": {
+        "type": "rect",
+        "x": 0.4,
+        "y": 0.39,
+        "l": 0.14,
+        "h": 0.2
+      },
+      "action": {
+        "type": "aller",
+        "scene": "atelier"
+      }
+    },
+    {
+      "id": "velos",
+      "libelle": "Le travail à l’usine",
+      "forme": {
+        "type": "rect",
+        "x": 0.68,
+        "y": 0.61,
+        "l": 0.3,
+        "h": 0.26
+      },
+      "cadrage": [
+        0.83,
+        0.74,
+        1.5
+      ],
+      "action": {
+        "type": "fiche",
+        "fiche": "travail"
+      }
+    }
+  ],
+  "repliques": [
+    {
+      "personnage": "Grand-père",
+      "texte": "Le matin, on laissait les vélos dans la cour. La porte de l’atelier était juste au fond."
+    }
+  ],
+  "animations": [],
+  "sons": [],
+  "alternative_textuelle": "Le portail de l’usine est ouvert. Des ouvriers entrent dans la cour et des vélos sont rangés contre le mur.",
+  "validation": {
+    "etat": "brouillon"
+  }
+}

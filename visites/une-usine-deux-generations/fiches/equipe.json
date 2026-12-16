@@ -1,0 +1,27 @@
+{
+  "schema": "immersion/fiche@1",
+  "id": "equipe",
+  "rubrique": "Récit",
+  "titre": "La photo d’équipe",
+  "etat": "maquette",
+  "nature": "fiction_pedagogique",
+  "certitude": "artistique",
+  "blocs": [
+    {
+      "type": "archive",
+      "ressource": "photo-equipe",
+      "legende": "Reconstitution fictive — équipe de l’atelier, 1986.",
+      "alt": "Tirage couleur fictif représentant l’équipe devant la porte bleue de l’atelier."
+    },
+    {
+      "type": "replique",
+      "personnage": "Grand-père",
+      "texte": "Tu vois, en veste bleue, c’est moi. À côté, c’est elle qui m’a appris à mesurer. Elle me disait de fermer les becs doucement, puis de recommencer."
+    }
+  ],
+  "questions_preparees": [],
+  "sortie": {
+    "libelle": "Revenir au présent",
+    "scene": "retour"
+  }
+}

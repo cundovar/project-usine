@@ -1,0 +1,108 @@
+{
+  "schema": "immersion/scene@1",
+  "id": "atelier",
+  "titre": "Un atelier",
+  "description": "Scène d'essai.",
+  "reference": {
+    "largeur": 1000,
+    "hauteur": 1000
+  },
+  "camera": {
+    "repos": [
+      0.5,
+      0.5,
+      1
+    ],
+    "parallaxe": 0,
+    "profondeur": 0.02,
+    "plan": 0.0
+  },
+  "calques": [
+    {
+      "id": "fond",
+      "ressource": "fond",
+      "profondeur": 0
+    },
+    {
+      "id": "devant",
+      "ressource": "fond",
+      "profondeur": 1.0,
+      "echelle": 1.05,
+      "ancre": [
+        0.5,
+        1.0
+      ],
+      "cadre": [
+        0.1,
+        0.5,
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "etabli",
+      "libelle": "L'établi",
+      "forme": {
+        "type": "rect",
+        "x": 0.1,
+        "y": 0.1,
+        "l": 0.3,
+        "h": 0.3
+      },
+      "action": {
+        "type": "fiche",
+        "fiche": "etabli"
+      },
+      "calque": "devant"
+    },
+    {
+      "id": "porte",
+      "libelle": "Sortir dans la cour",
+      "forme": {
+        "type": "rect",
+        "x": 0.6,
+        "y": 0.2,
+        "l": 0.2,
+        "h": 0.5
+      },
+      "action": {
+        "type": "aller",
+        "scene": "cour"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "type": "oscillation",
+      "calque": "devant",
+      "amplitude": 1,
+      "periode": 5
+    }
+  ],
+  "sons": [
+    {
+      "id": "air",
+      "type": "souffle",
+      "volume": 0.3,
+      "ton": 400
+    }
+  ],
+  "alternative_textuelle": "Un atelier avec un établi.",
+  "validation": {
+    "etat": "brouillon"
+  },
+  "repliques": [
+    {
+      "personnage": "Ouvrière",
+      "texte": "Voilà mon établi."
+    }
+  ],
+  "sorties": [
+    {
+      "libelle": "Aller dans la cour",
+      "scene": "cour"
+    }
+  ]
+}

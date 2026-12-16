@@ -1,0 +1,29 @@
+{
+  "schema": "immersion/fiche@1",
+  "id": "travail",
+  "rubrique": "Travail",
+  "titre": "Le travail à l’usine",
+  "etat": "maquette",
+  "nature": "reconstitution",
+  "certitude": "documente",
+  "blocs": [
+    {
+      "type": "texte",
+      "texte": "À Renault Flins, une équipe dirigée par l'ergonome Antoine Laville étudie les conditions de travail à partir de 1984. Les photographies réunies dans l'annexe permettent d'observer les postes et les gestes. Le Musée national de l'histoire de l'immigration documente aussi la place et les mobilisations des ouvriers immigrés, notamment à Renault Billancourt. Ces sources donnent des repères sur le travail industriel en Île-de-France. Le portail, les vélos et les ouvriers visibles dans la visite appartiennent à la reconstitution."
+    },
+    {
+      "type": "sources",
+      "liens": [
+        {
+          "titre": "Renault Flins, étude d'ergonomie, voir notamment les photos 3 et 4",
+          "url": "https://www.pagedeflins.fr/les-sources-en-ligne/f-etude-dergonomie"
+        },
+        {
+          "titre": "Immigrations : les luttes s'affichent !, Musée national de l'histoire de l'immigration",
+          "url": "https://www.histoire-immigration.fr/en/node/7537"
+        }
+      ]
+    }
+  ],
+  "questions_preparees": []
+}

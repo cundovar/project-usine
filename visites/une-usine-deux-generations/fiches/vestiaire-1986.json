@@ -1,0 +1,25 @@
+{
+  "schema": "immersion/fiche@1",
+  "id": "vestiaire-1986",
+  "rubrique": "Lieux",
+  "titre": "Le vestiaire en 1986",
+  "etat": "maquette",
+  "nature": "reconstitution",
+  "certitude": "documente",
+  "blocs": [
+    {
+      "type": "texte",
+      "texte": "En 1986, Gabriel Stauffer photographie les vestiaires de la tour Eiffel. Le musée Carnavalet conserve le tirage sous le numéro PH24721. La photographie donne un exemple documenté de vestiaire de travail à Paris la même année que la fiction. Observer les casiers, les sièges et la lumière de la pièce."
+    },
+    {
+      "type": "sources",
+      "liens": [
+        {
+          "titre": "Gabriel Stauffer, Vestiaires de la tour Eiffel, Paris Musées / musée Carnavalet",
+          "url": "https://www.parismuseescollections.paris.fr/en/node/373729"
+        }
+      ]
+    }
+  ],
+  "questions_preparees": []
+}

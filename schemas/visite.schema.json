@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "immersion/visite@1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "id", "titre", "entree", "scenes", "fiches"],
+  "definitions": { "nom": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" } },
+  "properties": {
+    "schema": { "const": "immersion/visite@1" },
+    "id": { "$ref": "#/definitions/nom" },
+    "titre": { "type": "string", "maxLength": 120 },
+    "entree": { "$ref": "#/definitions/nom" },
+    "scenes": { "type": "array", "minItems": 1, "maxItems": 40, "items": { "$ref": "#/definitions/nom" } },
+    "fiches": { "type": "array", "maxItems": 200, "items": { "$ref": "#/definitions/nom" } },
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "accent": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" } }
+    }
+  }
+}

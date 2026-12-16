@@ -1,0 +1,50 @@
+{
+  "schema": "immersion/scene@1",
+  "id": "retour",
+  "titre": "Le portail",
+  "sous_titre": "Aujourd’hui",
+  "description": "Retour devant le portail fermé, aujourd'hui.",
+  "reference": {
+    "largeur": 886,
+    "hauteur": 442
+  },
+  "camera": {
+    "repos": [
+      0.5,
+      0.5,
+      1
+    ],
+    "parallaxe": 0,
+    "ajustement": "entier"
+  },
+  "calques": [
+    {
+      "id": "decor",
+      "ressource": "portail-present",
+      "profondeur": 0
+    }
+  ],
+  "zones": [],
+  "repliques": [
+    {
+      "personnage": "Petite-fille",
+      "texte": "Tu pourrais me montrer comment on mesure ?"
+    },
+    {
+      "personnage": "Grand-père",
+      "texte": "Oui. J’ai encore mon pied à coulisse à la maison."
+    }
+  ],
+  "sorties": [
+    {
+      "libelle": "Recommencer",
+      "scene": "portail-present"
+    }
+  ],
+  "animations": [],
+  "sons": [],
+  "alternative_textuelle": "Le grand-père et sa petite-fille devant la grille fermée.",
+  "validation": {
+    "etat": "brouillon"
+  }
+}

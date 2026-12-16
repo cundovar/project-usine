@@ -1,0 +1,33 @@
+{
+  "schema": "immersion/fiche@1",
+  "id": "bati",
+  "rubrique": "Patrimoine",
+  "titre": "Le bâti industriel",
+  "etat": "maquette",
+  "nature": "reconstitution",
+  "certitude": "documente",
+  "blocs": [
+    {
+      "type": "texte",
+      "texte": "À La Courneuve, Babcock & Wilcox s'installe en 1898 pour fabriquer des chaudières industrielles. Le site rassemble notamment des ateliers de fonderie, de forge, de mécanique et de chaudronnerie. Certaines halles édifiées entre 1919 et 1925 associent béton armé, brique rouge et grandes portes métalliques. La notice patrimoniale et une carte postale de l'entrée permettent d'observer les façades et les accès. En 2023, le Département présente la reconversion de cet ancien site industriel."
+    },
+    {
+      "type": "sources",
+      "liens": [
+        {
+          "titre": "Notice Babcock & Wilcox, Atlas du patrimoine de la Seine-Saint-Denis",
+          "url": "https://patrimoine.seinesaintdenis.fr/Babcock-Wilcox"
+        },
+        {
+          "titre": "Carte postale de l'entrée, Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:La_Courneuve.Entr%C3%A9e_de_l%27Usine_Babcok_et_Wilcox.jpg"
+        },
+        {
+          "titre": "Quand Babcock se réinvente, Département de la Seine-Saint-Denis, 12 juillet 2023",
+          "url": "https://seinesaintdenis.fr/actualite/culture-patrimoine/Quand-Babcock-se-reinvente/"
+        }
+      ]
+    }
+  ],
+  "questions_preparees": []
+}

@@ -1,0 +1,523 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "immersion/scene@1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "titre",
+    "description",
+    "reference",
+    "camera",
+    "calques",
+    "zones",
+    "animations",
+    "sons",
+    "alternative_textuelle",
+    "validation"
+  ],
+  "definitions": {
+    "nom": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "fraction": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "cadre": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": [
+        {
+          "$ref": "#/definitions/fraction"
+        },
+        {
+          "$ref": "#/definitions/fraction"
+        },
+        {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 4
+        }
+      ]
+    },
+    "point": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "$ref": "#/definitions/fraction"
+      }
+    }
+  },
+  "properties": {
+    "schema": {
+      "const": "immersion/scene@1"
+    },
+    "id": {
+      "$ref": "#/definitions/nom"
+    },
+    "titre": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "sous_titre": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "largeur",
+        "hauteur"
+      ],
+      "properties": {
+        "largeur": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "hauteur": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repos",
+        "parallaxe"
+      ],
+      "properties": {
+        "repos": {
+          "$ref": "#/definitions/cadre"
+        },
+        "parallaxe": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.05
+        },
+        "profondeur": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.05
+        },
+        "plan": {
+          "$ref": "#/definitions/fraction"
+        },
+        "ajustement": {
+          "enum": [
+            "couvrir",
+            "entier"
+          ]
+        }
+      }
+    },
+    "calques": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "ressource",
+          "profondeur"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/definitions/nom"
+          },
+          "ressource": {
+            "$ref": "#/definitions/nom"
+          },
+          "profondeur": {
+            "$ref": "#/definitions/fraction"
+          },
+          "echelle": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 1.25
+          },
+          "ancre": {
+            "$ref": "#/definitions/point"
+          },
+          "cadre": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "$ref": "#/definitions/fraction"
+            }
+          },
+          "ajustement": {
+            "enum": [
+              "etirer",
+              "couvrir"
+            ]
+          }
+        }
+      }
+    },
+    "zones": {
+      "type": "array",
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "libelle",
+          "forme",
+          "action"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/definitions/nom"
+          },
+          "libelle": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "cadrage": {
+            "$ref": "#/definitions/cadre"
+          },
+          "forme": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "x",
+                  "y",
+                  "l",
+                  "h"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "rect"
+                  },
+                  "x": {
+                    "$ref": "#/definitions/fraction"
+                  },
+                  "y": {
+                    "$ref": "#/definitions/fraction"
+                  },
+                  "l": {
+                    "$ref": "#/definitions/fraction"
+                  },
+                  "h": {
+                    "$ref": "#/definitions/fraction"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "cx",
+                  "cy",
+                  "l",
+                  "h"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "ellipse"
+                  },
+                  "cx": {
+                    "$ref": "#/definitions/fraction"
+                  },
+                  "cy": {
+                    "$ref": "#/definitions/fraction"
+                  },
+                  "l": {
+                    "$ref": "#/definitions/fraction"
+                  },
+                  "h": {
+                    "$ref": "#/definitions/fraction"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "points"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "polygone"
+                  },
+                  "points": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 24,
+                    "items": {
+                      "$ref": "#/definitions/point"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "action": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "fiche"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "fiche"
+                  },
+                  "fiche": {
+                    "$ref": "#/definitions/nom"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "scene"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "aller"
+                  },
+                  "scene": {
+                    "$ref": "#/definitions/nom"
+                  },
+                  "transition": {
+                    "enum": [
+                      "noir",
+                      "fondu"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "calque": {
+            "$ref": "#/definitions/nom"
+          }
+        }
+      }
+    },
+    "animations": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "zone",
+              "densite",
+              "vitesse"
+            ],
+            "properties": {
+              "type": {
+                "const": "particules"
+              },
+              "zone": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "$ref": "#/definitions/fraction"
+                }
+              },
+              "densite": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 300
+              },
+              "vitesse": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 0.2
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "centre",
+              "rayon",
+              "variation",
+              "periode"
+            ],
+            "properties": {
+              "type": {
+                "const": "lumiere"
+              },
+              "centre": {
+                "$ref": "#/definitions/point"
+              },
+              "rayon": {
+                "$ref": "#/definitions/fraction"
+              },
+              "variation": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 0.5
+              },
+              "periode": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 600
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "calque",
+              "amplitude",
+              "periode"
+            ],
+            "properties": {
+              "type": {
+                "const": "oscillation"
+              },
+              "calque": {
+                "$ref": "#/definitions/nom"
+              },
+              "amplitude": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 5
+              },
+              "periode": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 600
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sons": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type",
+          "volume",
+          "ton"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/definitions/nom"
+          },
+          "type": {
+            "const": "souffle"
+          },
+          "volume": {
+            "$ref": "#/definitions/fraction"
+          },
+          "ton": {
+            "type": "number",
+            "minimum": 80,
+            "maximum": 4000
+          }
+        }
+      }
+    },
+    "alternative_textuelle": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "etat"
+      ],
+      "properties": {
+        "etat": {
+          "enum": [
+            "brouillon",
+            "valide"
+          ]
+        }
+      }
+    },
+    "repliques": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "personnage",
+          "texte"
+        ],
+        "properties": {
+          "personnage": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "texte": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400
+          }
+        }
+      }
+    },
+    "sorties": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "libelle",
+          "scene"
+        ],
+        "properties": {
+          "libelle": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "scene": {
+            "$ref": "#/definitions/nom"
+          }
+        }
+      }
+    }
+  }
+}
