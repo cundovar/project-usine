@@ -12,9 +12,9 @@
     "repos": [
       0.5,
       0.5,
-      1
+      1.04
     ],
-    "parallaxe": 0,
+    "parallaxe": 0.006,
     "ajustement": "entier"
   },
   "calques": [
@@ -67,8 +67,26 @@
       "texte": "Le matin, on laissait les vélos dans la cour. La porte de l’atelier était juste au fond."
     }
   ],
-  "animations": [],
-  "sons": [],
+  "animations": [
+    {
+      "type": "lumiere",
+      "centre": [
+        0.45,
+        0.3
+      ],
+      "rayon": 0.6,
+      "variation": 0.2,
+      "periode": 30
+    }
+  ],
+  "sons": [
+    {
+      "id": "air",
+      "type": "souffle",
+      "volume": 0.6,
+      "ton": 1500
+    }
+  ],
   "alternative_textuelle": "Le portail de l’usine est ouvert. Des ouvriers entrent dans la cour et des vélos sont rangés contre le mur.",
   "validation": {
     "etat": "brouillon"

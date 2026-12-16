@@ -12,9 +12,9 @@
     "repos": [
       0.5,
       0.5,
-      1
+      1.04
     ],
-    "parallaxe": 0,
+    "parallaxe": 0.006,
     "ajustement": "entier"
   },
   "calques": [
@@ -70,8 +70,37 @@
       "scene": "retour"
     }
   ],
-  "animations": [],
-  "sons": [],
+  "animations": [
+    {
+      "type": "particules",
+      "zone": [
+        0.5,
+        0.0,
+        0.5,
+        0.78
+      ],
+      "densite": 60,
+      "vitesse": 0.01
+    },
+    {
+      "type": "lumiere",
+      "centre": [
+        0.93,
+        0.12
+      ],
+      "rayon": 0.55,
+      "variation": 0.22,
+      "periode": 27
+    }
+  ],
+  "sons": [
+    {
+      "id": "air",
+      "type": "souffle",
+      "volume": 0.3,
+      "ton": 380
+    }
+  ],
   "alternative_textuelle": "Des casiers métalliques, un banc et une petite photo de groupe dans le vestiaire.",
   "validation": {
     "etat": "brouillon"

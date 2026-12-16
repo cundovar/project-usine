@@ -53,6 +53,8 @@ Ce que ce dépôt a ajouté au contrat d'origine :
 
 Retiré : le mode « aperçu », qui lisait une visite auprès de l'application Marx Project.
 
+Chaque scène a une lumière qui varie lentement et un souffle d'air (sur le bouton « Activer le son ») ; l'atelier et le vestiaire ont de la poussière dans la lumière. L'image est agrandie de 4 % pour que le regard suive le pointeur : ses bords dépassent un peu du cadre. Il n'y a pas de calques de profondeur : chaque décor est une seule image.
+
 ## Vérifié le 2026-12-16
 
 - Types, lint, 48 tests, build, contrôle de la visite en ligne de commande.

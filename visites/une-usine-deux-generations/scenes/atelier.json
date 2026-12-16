@@ -12,9 +12,9 @@
     "repos": [
       0.5,
       0.5,
-      1
+      1.04
     ],
-    "parallaxe": 0,
+    "parallaxe": 0.006,
     "ajustement": "entier"
   },
   "calques": [
@@ -67,8 +67,37 @@
       "texte": "Sur l’établi, je gardais toujours cet outil à portée de main."
     }
   ],
-  "animations": [],
-  "sons": [],
+  "animations": [
+    {
+      "type": "particules",
+      "zone": [
+        0.0,
+        0.0,
+        0.6,
+        0.72
+      ],
+      "densite": 80,
+      "vitesse": 0.012
+    },
+    {
+      "type": "lumiere",
+      "centre": [
+        0.15,
+        0.15
+      ],
+      "rayon": 0.6,
+      "variation": 0.24,
+      "periode": 24
+    }
+  ],
+  "sons": [
+    {
+      "id": "air",
+      "type": "souffle",
+      "volume": 0.35,
+      "ton": 300
+    }
+  ],
   "alternative_textuelle": "Un pied à coulisse et un axe d’acier sur un établi en bois, dans l’atelier.",
   "validation": {
     "etat": "brouillon"
