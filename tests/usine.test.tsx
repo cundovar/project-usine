@@ -108,6 +108,17 @@ describe('une usine, deux générations', () => {
     expect(actions().getByRole('button', { name: 'Revenir au présent' })).toBeTruthy();
   });
 
+  it('raconte le travail à l’usine comme un récit, les liens en fin de fiche', async () => {
+    render(<Visite />);
+    await aller(`#/${ID}/portail-1986`, 'Le portail');
+    fireEvent.click(actions().getByRole('button', { name: 'Le travail à l’usine' }));
+    suivre();
+    const fiche = await screen.findByRole('dialog');
+    expect(fiche.textContent).toContain('Fiction pédagogique');
+    expect(fiche.textContent).toContain('Pour aller plus loin');
+    expect(within(fiche).getAllByRole('link')).toHaveLength(2);
+  });
+
   it('« Précédent » ramène à la scène d’avant, même après avoir ouvert et fermé une fiche', async () => {
     render(<Visite />);
     await aller(`#/${ID}/atelier`, 'L’atelier');

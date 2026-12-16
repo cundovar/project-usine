@@ -106,7 +106,7 @@ export type Bloc =
   | { type: 'archive'; ressource: string | null; legende?: string; alt?: string }
   | { type: 'replique'; personnage: string; texte: string }
   /** Des liens vers les notices : la seule adresse extérieure qu'une visite puisse porter, et rien n'en est chargé. */
-  | { type: 'sources'; liens: { titre: string; url: string }[] }
+  | { type: 'sources'; titre?: string; liens: { titre: string; url: string }[] }
   | { type: 'citation'; texte: string; auteur?: string }
   | { type: 'calcul'; operation: 'rapport'; libelle: string; numerateur: Valeur; denominateur: Valeur };
 

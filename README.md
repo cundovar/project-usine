@@ -55,7 +55,7 @@ Retiré : le mode « aperçu », qui lisait une visite auprès de l'application 
 
 ## Vérifié le 2026-12-16
 
-- Types, lint, 47 tests, build, contrôle de la visite en ligne de commande.
+- Types, lint, 48 tests, build, contrôle de la visite en ligne de commande.
 - Dans le navigateur intégré de l'application Claude, sur le dossier construit : le parcours 7 → 1986 → atelier → pied à coulisse → vestiaire → photo → retour au présent ; le fondu vers 1986 ; une fiche ouverte au clavier, fermée par Échap, le focus rendu à son bouton ; l'écran de 360 px (image entière, boutons de 44 px, pas de défilement horizontal) ; aucune requête hors de la page ; aucune erreur en console.
 - Cinq des six liens de sources renvoient une page ; leur contenu n'a pas été lu. Celui du Science Museum Group refuse les requêtes automatiques.
 

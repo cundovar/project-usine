@@ -32,7 +32,7 @@ function BlocFiche({ bloc, ensemble }: { bloc: Bloc; ensemble: Ensemble }) {
   if (bloc.type === 'sources') {
     return (
       <section className="sources">
-        <h3>Sources</h3>
+        <h3>{bloc.titre ?? 'Sources'}</h3>
         <ul>
           {bloc.liens.filter((l) => lienSur(l.url)).map((l) => (
             <li key={l.url}>

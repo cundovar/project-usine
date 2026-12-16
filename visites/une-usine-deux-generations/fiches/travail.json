@@ -1,18 +1,32 @@
 {
   "schema": "immersion/fiche@1",
   "id": "travail",
-  "rubrique": "Travail",
+  "rubrique": "Récit",
   "titre": "Le travail à l’usine",
   "etat": "maquette",
-  "nature": "reconstitution",
-  "certitude": "documente",
+  "nature": "fiction_pedagogique",
+  "certitude": "artistique",
   "blocs": [
     {
+      "type": "replique",
+      "personnage": "Grand-père",
+      "texte": "J’arrivais à vélo, avant le jour. On les rangeait contre le mur, sans antivol : personne n’aurait touché au vélo d’un collègue."
+    },
+    {
       "type": "texte",
-      "texte": "À Renault Flins, une équipe dirigée par l'ergonome Antoine Laville étudie les conditions de travail à partir de 1984. Les photographies réunies dans l'annexe permettent d'observer les postes et les gestes. Le Musée national de l'histoire de l'immigration documente aussi la place et les mobilisations des ouvriers immigrés, notamment à Renault Billancourt. Ces sources donnent des repères sur le travail industriel en Île-de-France. Le portail, les vélos et les ouvriers visibles dans la visite appartiennent à la reconstitution."
+      "texte": "Il est tout jeune quand il passe ce portail pour la première fois. On lui donne un bleu trop grand, un casier, et une place à l’établi, près de la fenêtre. Le premier matin, il ne sait pas où poser ses mains. Le bruit des tours couvre tout : on se parle de près, ou par gestes."
+    },
+    {
+      "type": "texte",
+      "texte": "Puis les journées prennent leur forme. La sirène, le café bu debout, les pièces qui arrivent par caisses. Chaque axe passe entre ses mains, puis entre les becs du pied à coulisse. Trop large, la pièce repart à la machine. Trop fine, elle est perdue. Il apprend à entendre, au son du tour, quand quelque chose ne va pas."
+    },
+    {
+      "type": "texte",
+      "texte": "Le soir, il reprend son vélo dans la cour. Ses mains sentent l’huile et le métal jusqu’au lendemain. Il ne dit à personne qu’il est fier, mais il compte, en pédalant, les pièces bonnes de sa journée."
     },
     {
       "type": "sources",
+      "titre": "Pour aller plus loin",
       "liens": [
         {
           "titre": "Renault Flins, étude d'ergonomie, voir notamment les photos 3 et 4",
