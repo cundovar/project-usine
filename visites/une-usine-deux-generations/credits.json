@@ -67,17 +67,6 @@
       "outil": "ImageGen",
       "note": "Calque de profondeur : la même image que le décor, gardée dans un tracé."
     },
-    "portail-1986-velos": {
-      "fichier": "medias/portail-1986-velos.webp",
-      "nature": "illustration_generee",
-      "auteur": "Image générée, sans auteur déclaré",
-      "origine": "Découpé à la main dans le décor « portail-1986 »",
-      "licence": "Conditions d'usage de l'outil non relues",
-      "usage_commercial": "a_verifier",
-      "attribution": "Les vélos — premier plan découpé",
-      "outil": "ImageGen",
-      "note": "Calque de profondeur : la même image que le décor, gardée dans un tracé."
-    },
     "atelier-etabli": {
       "fichier": "medias/atelier-etabli.webp",
       "nature": "illustration_generee",
