@@ -26,14 +26,14 @@
   ],
   "zones": [
     {
-      "id": "sept",
-      "libelle": "Toucher le chiffre 7",
+      "id": "portail",
+      "libelle": "Passer le portail",
       "forme": {
         "type": "rect",
-        "x": 0.05,
-        "y": 0.15,
-        "l": 0.1,
-        "h": 0.32
+        "x": 0.23,
+        "y": 0.31,
+        "l": 0.4,
+        "h": 0.5
       },
       "action": {
         "type": "aller",
@@ -69,7 +69,7 @@
     },
     {
       "personnage": "Grand-père",
-      "texte": "Oui. Tu vois le sept, sur le mur ? On entrait par là."
+      "texte": "Oui. Tu vois ce portail ? On entrait par là, tous les matins."
     }
   ],
   "animations": [],

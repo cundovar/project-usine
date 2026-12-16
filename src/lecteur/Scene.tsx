@@ -13,7 +13,8 @@ import { passage } from './passage';
 const DUREE = 1100;
 const DUREE_DEPART = 1300;
 const DUREE_ARRIVEE = 1600;
-const DUREE_FONDU = 900;
+/** Le fondu, puis l'image suivante tenue un moment avec son époque : le temps de la lire. */
+const DUREE_FONDU = 2800;
 const ETROIT = 820;
 const SEUIL_GLISSER = 6;
 /** La part de la hauteur que la fiche occupe sur un écran étroit : la même que dans theme.css. */

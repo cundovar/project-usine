@@ -35,20 +35,21 @@ describe('une usine, deux générations', () => {
     expect(await screen.findByRole('heading', { name: 'Le portail' })).toBeTruthy();
     expect(screen.getByText('Aujourd’hui')).toBeTruthy();
     expect(screen.getByText(/C’était ici que tu travaillais/)).toBeTruthy();
-    expect(actions().getByRole('button', { name: 'Toucher le chiffre 7' })).toBeTruthy();
+    expect(screen.getByText(/Tu vois ce portail/)).toBeTruthy();
+    expect(actions().getByRole('button', { name: 'Passer le portail' })).toBeTruthy();
     expect(actions().getByRole('button', { name: 'Découvrir le bâti industriel' })).toBeTruthy();
     expect(actions().queryByRole('button', { name: 'Précédent' })).toBeNull();
     expect(screen.getByText('Décor : Illustration générée par IA')).toBeTruthy();
   });
 
-  it('fond le portail vers 1986 quand on touche le 7', async () => {
+  it('fond le portail vers 1986 quand on le passe', async () => {
     const { container } = render(<Visite />);
     await screen.findByRole('heading', { name: 'Le portail' });
-    fireEvent.click(actions().getByRole('button', { name: 'Toucher le chiffre 7' }));
+    fireEvent.click(actions().getByRole('button', { name: 'Passer le portail' }));
     const fondu = container.querySelector('.croise') as HTMLElement;
     expect(fondu.textContent).toBe('1986');
     expect(fondu.querySelector('img')?.getAttribute('src')).toBe(`visites/${ID}/medias/portail-1986.webp`);
-    await waitFor(() => expect(window.location.hash).toBe(`#/${ID}/portail-1986`), { timeout: 3000 });
+    await waitFor(() => expect(window.location.hash).toBe(`#/${ID}/portail-1986`), { timeout: 4500 });
     suivre();
     expect(await screen.findByText(/on laissait les vélos dans la cour/)).toBeTruthy();
     expect(actions().getByRole('button', { name: 'Précédent' })).toBeTruthy();
@@ -58,7 +59,7 @@ describe('une usine, deux générations', () => {
     vi.stubGlobal('matchMedia', () => ({ matches: true }));
     const { container } = render(<Visite />);
     await screen.findByRole('heading', { name: 'Le portail' });
-    fireEvent.click(actions().getByRole('button', { name: 'Toucher le chiffre 7' }));
+    fireEvent.click(actions().getByRole('button', { name: 'Passer le portail' }));
     expect(container.querySelector('.croise')).toBeNull();
     expect(window.location.hash).toBe(`#/${ID}/portail-1986`);
   });
