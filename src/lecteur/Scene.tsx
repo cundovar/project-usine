@@ -289,6 +289,7 @@ export function Scene({ ensemble, scene, zoneOuverte, surZone, surScene }: Props
   const poussiere = scene.animations.find((a) => a.type === 'particules');
   const passages = scene.zones.filter((z) => z.action.type === 'aller');
   const sorties = scene.sorties ?? [];
+  const retour = scene.precedente;
   const suivante = croise?.action.type === 'aller' ? ensemble.scenes[croise.action.scene] : undefined;
   const imageSuivante = suivante ? fichierDuFond(ensemble, suivante.id) : null;
 
@@ -399,7 +400,7 @@ export function Scene({ ensemble, scene, zoneOuverte, surZone, surScene }: Props
       <div className="voile" aria-hidden="true" />
       {!entier && titre}
       {!entier && !fiche && repliques}
-      {!entier && passages.length + sorties.length > 0 && !fiche && (
+      {!entier && passages.length + sorties.length + (retour ? 1 : 0) > 0 && !fiche && (
         <nav className="passages" aria-label="Passages" onPointerDown={(e) => e.stopPropagation()}>
           {passages.map((z) => (
             <button key={z.id} type="button" onClick={() => agir(z, true)}>
@@ -411,6 +412,11 @@ export function Scene({ ensemble, scene, zoneOuverte, surZone, surScene }: Props
               {s.libelle}
             </button>
           ))}
+          {retour && (
+            <button type="button" onClick={() => surScene(retour)}>
+              Précédent
+            </button>
+          )}
         </nav>
       )}
       {natures.length > 0 && <p className="mention">Décor : {natures.map((n) => NATURES[n]).join(', ')}</p>}
@@ -435,8 +441,8 @@ export function Scene({ ensemble, scene, zoneOuverte, surZone, surScene }: Props
       <section className="recit">
         {repliques}
         <nav className="actions" aria-label="Actions">
-          {scene.id !== ensemble.visite.entree && (
-            <button type="button" className="discret" onClick={() => window.history.back()}>
+          {retour && (
+            <button type="button" className="discret" onClick={() => surScene(retour)}>
               Précédent
             </button>
           )}

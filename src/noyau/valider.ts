@@ -70,6 +70,7 @@ export function erreursEnsemble({ visite, credits, scenes, fiches }: Ensemble): 
       if (z.action.type === 'fiche' && !fiches[z.action.fiche]) e.push(`scène ${scene.id} : fiche ${z.action.fiche} absente`);
       if (z.action.type === 'aller' && !scenes[z.action.scene]) e.push(`scène ${scene.id} : destination ${z.action.scene} absente`);
     }
+    if (scene.precedente && !scenes[scene.precedente]) e.push(`scène ${scene.id} : scène précédente ${scene.precedente} absente`);
     for (const s of scene.sorties ?? []) {
       if (!scenes[s.scene]) e.push(`scène ${scene.id} : destination ${s.scene} absente`);
     }

@@ -85,6 +85,8 @@ export interface Scene {
   zones: Zone[];
   repliques?: Replique[];
   sorties?: Sortie[];
+  /** La scène d'où l'on vient dans le récit : le bouton « Précédent » y ramène, même après un rechargement. */
+  precedente?: string;
   animations: Animation[];
   sons: Son[];
   alternative_textuelle: string;

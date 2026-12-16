@@ -107,4 +107,21 @@ describe('une usine, deux générations', () => {
     expect(calques).toEqual([`visites/${ID}/medias/vestiaire.webp`, `visites/${ID}/medias/photo-equipe.webp`]);
     expect(actions().getByRole('button', { name: 'Revenir au présent' })).toBeTruthy();
   });
+
+  it('« Précédent » ramène à la scène d’avant, même après avoir ouvert et fermé une fiche', async () => {
+    render(<Visite />);
+    await aller(`#/${ID}/atelier`, 'L’atelier');
+    fireEvent.click(actions().getByRole('button', { name: 'Examiner le pied à coulisse' }));
+    suivre();
+    await screen.findByRole('dialog');
+    fireEvent.keyDown(window, { key: 'Escape' });
+    suivre();
+    fireEvent.click(actions().getByRole('button', { name: 'Précédent' }));
+    suivre();
+    expect(window.location.hash).toBe(`#/${ID}/portail-1986`);
+    await screen.findByText(/on laissait les vélos dans la cour/);
+    fireEvent.click(actions().getByRole('button', { name: 'Précédent' }));
+    suivre();
+    expect(window.location.hash).toBe(`#/${ID}/portail-present`);
+  });
 });

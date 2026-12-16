@@ -56,26 +56,6 @@
         "type": "fiche",
         "fiche": "equipe"
       }
-    },
-    {
-      "id": "casiers",
-      "libelle": "Découvrir le vestiaire",
-      "forme": {
-        "type": "rect",
-        "x": 0.38,
-        "y": 0.1,
-        "l": 0.2,
-        "h": 0.62
-      },
-      "cadrage": [
-        0.55,
-        0.4,
-        1.4
-      ],
-      "action": {
-        "type": "fiche",
-        "fiche": "vestiaire-1986"
-      }
     }
   ],
   "repliques": [
@@ -95,5 +75,6 @@
   "alternative_textuelle": "Des casiers métalliques, un banc et une petite photo de groupe dans le vestiaire.",
   "validation": {
     "etat": "brouillon"
-  }
+  },
+  "precedente": "atelier"
 }

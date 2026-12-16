@@ -31,7 +31,7 @@ node outils/dist/verifier.mjs visites/une-usine-deux-generations
 - `src/noyau/` — le contrat d'une visite et ses calculs, en fonctions pures : caméra, profondeur, formes, chemins, contrôles.
 - `src/lecteur/` — le lecteur (React) : scène, fiche, version texte, crédits. Il ne connaît aucune visite ; un test le vérifie.
 - `schemas/` — la forme vérifiable des fichiers d'une visite.
-- `visites/une-usine-deux-generations/` — la visite : `visite.json`, cinq scènes, cinq fiches, `credits.json`, cinq images WebP.
+- `visites/une-usine-deux-generations/` — la visite : `visite.json`, cinq scènes, quatre fiches, `credits.json`, cinq images WebP.
 - `tests/` — le noyau, le lecteur sur une visite d'essai, et la visite livrée jouée de bout en bout.
 
 ## Le contrat d'une visite
@@ -46,6 +46,7 @@ Ce que ce dépôt a ajouté au contrat d'origine :
 | bloc de fiche `sources` | des liens `https` vers des notices ; la seule adresse extérieure admise |
 | `scene.sorties` | un passage sans place dans l'image : il n'a que son bouton |
 | `fiche.sortie` | un passage proposé au bas d'une fiche |
+| `scene.precedente` | la scène d'où l'on vient dans le récit : le bouton « Précédent » y ramène |
 | `action.transition: "fondu"` | l'image suivante, demandée d'avance, se fond sur celle-ci avec son époque ; immédiat si le visiteur préfère moins de mouvement |
 | `camera.ajustement: "entier"` | l'image tient tout entière à l'écran ; le titre au-dessus, les répliques et la liste des actions dessous |
 | `calque.ajustement: "couvrir"` | une image posée dans un cadre garde ses proportions |
@@ -54,9 +55,9 @@ Retiré : le mode « aperçu », qui lisait une visite auprès de l'application 
 
 ## Vérifié le 2026-12-16
 
-- Types, lint, 46 tests, build, contrôle de la visite en ligne de commande.
+- Types, lint, 47 tests, build, contrôle de la visite en ligne de commande.
 - Dans le navigateur intégré de l'application Claude, sur le dossier construit : le parcours 7 → 1986 → atelier → pied à coulisse → vestiaire → photo → retour au présent ; le fondu vers 1986 ; une fiche ouverte au clavier, fermée par Échap, le focus rendu à son bouton ; l'écran de 360 px (image entière, boutons de 44 px, pas de défilement horizontal) ; aucune requête hors de la page ; aucune erreur en console.
-- Six des sept liens de sources répondent. Celui du Science Museum Group refuse les requêtes automatiques : il n'a pas été vérifié.
+- Cinq des six liens de sources renvoient une page ; leur contenu n'a pas été lu. Celui du Science Museum Group refuse les requêtes automatiques.
 
 ## Non vérifié
 

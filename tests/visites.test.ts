@@ -112,9 +112,11 @@ describe('répliques, sources et sorties', () => {
     const e = essai();
     e.scenes.atelier!.sorties = [{ libelle: 'Dehors', scene: 'rue' }];
     e.fiches.etabli!.sortie = { libelle: 'Dehors', scene: 'quai' };
+    e.scenes.cour!.precedente = 'cave';
     const erreurs = erreursEnsemble(e).join('\n');
     expect(erreurs).toMatch(/scène atelier : destination rue absente/);
     expect(erreurs).toMatch(/fiche etabli : destination quai absente/);
+    expect(erreurs).toMatch(/scène cour : scène précédente cave absente/);
   });
   it('une transition ou un ajustement hors liste', () => {
     const s = essai().scenes.atelier!;

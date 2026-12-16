@@ -72,5 +72,6 @@
   "alternative_textuelle": "Le portail de l’usine est ouvert. Des ouvriers entrent dans la cour et des vélos sont rangés contre le mur.",
   "validation": {
     "etat": "brouillon"
-  }
+  },
+  "precedente": "portail-present"
 }
